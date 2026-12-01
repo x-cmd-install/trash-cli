@@ -30,8 +30,8 @@ x install trash-cli
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (0/10) — Found 0/13 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -46,7 +46,7 @@ x install trash-cli
 
 ## 流行度
 
-- **Star**: 4,649 · **Fork**: 217 · **开放 issue**: 279 · **贡献者**: 57
+- **Star**: 4,652 · **Fork**: 217 · **开放 issue**: 279 · **贡献者**: 57
 
 ## 累计统计
 
@@ -56,12 +56,31 @@ x install trash-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 6 | 6 | 1 | 4 | 11 |
-| last60d | 2026-10-01 | 0 | 14 | 7 | 1 | 8 | 84 |
-| 90d | 2026-09-01 | 2 | 16 | 7 | 4 | 9 | 359 |
-| last180d | 2026-06-03 | 2 | 26 | 7 | 5 | 10 | 424 |
-| 360d | 2025-12-05 | 2 | 28 | 7 | 6 | 15 | 427 |
-| last720d | 2024-12-10 | 2 | 32 | 7 | 12 | 18 | 435 |
+| 30d | 2026-11-01 | 0 | 5 | 6 | 1 | 4 | 11 |
+| last60d | 2026-10-02 | 0 | 14 | 7 | 1 | 8 | 84 |
+| 90d | 2026-09-02 | 2 | 16 | 7 | 4 | 9 | 359 |
+| last180d | 2026-06-04 | 2 | 26 | 7 | 5 | 10 | 424 |
+| 360d | 2025-12-06 | 2 | 28 | 7 | 6 | 15 | 427 |
+| last720d | 2024-12-11 | 2 | 32 | 7 | 12 | 18 | 435 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/trash-cli) 上共有 **107** 个发行版报告此项目。**21** 个 ✅ 已是最新上游版本，**80** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `0.24.5.26` | ⚠️ outdated |
+| Debian 14 | `0.24.5.26` | ⚠️ outdated |
+| Debian 13 | `0.24.5.26` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.24.5.26` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.23.11.10` | ⚠️ outdated |
+| Arch | `0.24.5.26` | ⚠️ outdated |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Fedora rawhide | `0.26.9.29` | ✅ latest |
+| Nix unstable | `0.26.9.29` | ✅ latest |
+| Void | `0.26.9.29` | ✅ latest |
+| Alpine edge | `0.26.9.29` | ✅ latest |
+| openSUSE Tumbleweed | `0.26.9.29` | ✅ latest |
 
 ## 改进这些数据
 
@@ -72,4 +91,4 @@ trash-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T06:00:00Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T14:06:58Z._
