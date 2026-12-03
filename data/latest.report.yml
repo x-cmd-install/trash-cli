@@ -7,7 +7,7 @@ about:
   latestVersion: "0.26.9.29"
   latestRelease: "0.26.9.29"
   latestPrerelease: "0.26.9.14"
-  collectedAt: 2026-12-02T19:58:29Z
+  collectedAt: 2026-12-03T23:36:09Z
 timeline:
   created: 2011-11-09
   lastCommit: 2026-11-20
@@ -29,47 +29,47 @@ language:
 totalBytes: 636437
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 5
     openPR: 6
     closedIssue: 1
     openIssue: 4
-    commit: 0
+    commit: 11
   last60d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
-    mergedPR: 11
+    mergedPR: 10
     openPR: 6
     closedIssue: 1
     openIssue: 7
-    commit: 0
+    commit: 84
   last90d:
-    since: 2026-09-03
+    since: 2026-09-04
     release: 2
     mergedPR: 16
     openPR: 7
     closedIssue: 4
-    openIssue: 9
-    commit: 0
+    openIssue: 8
+    commit: 359
   last180d:
-    since: 2026-06-05
+    since: 2026-06-06
     release: 2
     mergedPR: 26
     openPR: 7
     closedIssue: 5
     openIssue: 10
-    commit: 0
+    commit: 424
   last360d:
-    since: 2025-12-07
+    since: 2025-12-08
     release: 2
     mergedPR: 28
     openPR: 7
     closedIssue: 6
     openIssue: 15
-    commit: 0
+    commit: 427
   last720d:
-    since: 2024-12-12
+    since: 2024-12-13
     release: 2
     mergedPR: 32
     openPR: 7
@@ -85,7 +85,7 @@ total:
   commit: 2415
 ---
 path: /home/runner/.x-repo/github.com/andreafrancia/trash-cli
-collectedAt: 2026-12-02T19:58:32Z
+collectedAt: 2026-12-03T23:36:10Z
 loc:
   Python:
     code: 13599
