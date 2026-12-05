@@ -14,11 +14,11 @@ x install trash-cli
 
 ## Code insight
 
-Total: **14,918** lines of code across **576** files in the top 5 languages.
+Total: **15,039** lines of code across **578** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 13,599 | 294 | 4,043 | 555 |
+| Python | 13,720 | 301 | 4,046 | 557 |
 | Html | 509 | 4 | 1 | 1 |
 | ReStructuredText | 399 | 0 | 211 | 2 |
 | Bash | 199 | 89 | 49 | 16 |
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.26.9.29` (2026-09-29)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 4,661 · **Forks**: 217 · **Open issues**: 279 · **Contributors**: 57
+- **Stars**: 4,662 · **Forks**: 217 · **Open issues**: 279 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 90 · **Open PRs**: 7 · **Closed issues**: 200 · **Open issues**: 79 · **Commits**: 2415
+- **Releases**: 2 · **Merged PRs**: 91 · **Open PRs**: 6 · **Closed issues**: 200 · **Open issues**: 79 · **Commits**: 2468
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 5 | 6 | 0 | 4 | 11 |
-| last60d | 2026-10-05 | 0 | 10 | 6 | 1 | 7 | 84 |
-| 90d | 2026-09-05 | 2 | 16 | 7 | 4 | 8 | 359 |
-| last180d | 2026-06-07 | 2 | 26 | 7 | 5 | 10 | 424 |
-| 360d | 2025-12-09 | 2 | 28 | 7 | 6 | 15 | 427 |
-| last720d | 2024-12-14 | 2 | 32 | 7 | 12 | 18 | 435 |
+| 30d | 2026-11-05 | 0 | 5 | 5 | 0 | 4 | 64 |
+| last60d | 2026-10-06 | 0 | 11 | 5 | 1 | 5 | 137 |
+| 90d | 2026-09-06 | 2 | 17 | 6 | 4 | 8 | 412 |
+| last180d | 2026-06-08 | 2 | 27 | 6 | 5 | 10 | 477 |
+| 360d | 2025-12-10 | 2 | 29 | 6 | 6 | 15 | 480 |
+| last720d | 2024-12-15 | 2 | 33 | 6 | 12 | 18 | 488 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T12:51:15Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T05:53:51Z._
