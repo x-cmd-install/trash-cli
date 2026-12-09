@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,666 · **Forks**: 217 · **Open issues**: 279 · **Contributors**: 58
+- **Stars**: 4,669 · **Forks**: 217 · **Open issues**: 279 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -56,31 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 6 | 4 | 0 | 1 | 78 |
-| last60d | 2026-10-09 | 0 | 13 | 4 | 1 | 5 | 139 |
-| 90d | 2026-09-09 | 2 | 19 | 5 | 4 | 8 | 425 |
-| last180d | 2026-06-11 | 2 | 29 | 5 | 6 | 9 | 493 |
-| 360d | 2025-12-13 | 2 | 31 | 5 | 7 | 14 | 496 |
-| last720d | 2024-12-18 | 2 | 35 | 5 | 13 | 17 | 504 |
-
-## Distribution status
-
-Reported by **112** distros on [repology.org](https://repology.org/project/trash-cli). **25** are ✅ on the latest upstream release, **81** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.24.5.26` | ⚠️ outdated |
-| Debian 14 | `0.24.5.26` | ⚠️ outdated |
-| Debian 13 | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.23.11.10` | ⚠️ outdated |
-| Arch | `0.24.5.26` | ⚠️ outdated |
-| Homebrew | `0.26.9.29` | ✅ latest |
-| Fedora rawhide | `0.26.9.29` | ✅ latest |
-| Nix unstable | `0.26.9.29` | ✅ latest |
-| Void | `0.26.9.29` | ✅ latest |
-| Alpine edge | `0.26.9.29` | ✅ latest |
-| openSUSE Tumbleweed | `0.26.9.29` | ✅ latest |
+| 30d | 2026-11-09 | 0 | 6 | 4 | 0 | 1 | 78 |
+| last60d | 2026-10-10 | 0 | 13 | 4 | 1 | 5 | 139 |
+| 90d | 2026-09-10 | 2 | 18 | 5 | 4 | 8 | 425 |
+| last180d | 2026-06-12 | 2 | 29 | 5 | 6 | 9 | 493 |
+| 360d | 2025-12-14 | 2 | 31 | 5 | 7 | 13 | 496 |
+| last720d | 2024-12-19 | 2 | 35 | 5 | 13 | 17 | 504 |
 
 ## Improve this data
 
@@ -91,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T09:42:41Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T09:33:17Z._
