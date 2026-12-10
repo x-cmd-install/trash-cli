@@ -46,22 +46,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,669 · **Forks**: 217 · **Open issues**: 279 · **Contributors**: 58
+- **Stars**: 4,672 · **Forks**: 218 · **Open issues**: 279 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 93 · **Open PRs**: 5 · **Closed issues**: 201 · **Open issues**: 78 · **Commits**: 2484
+- **Releases**: 2 · **Merged PRs**: 93 · **Open PRs**: 6 · **Closed issues**: 201 · **Open issues**: 78 · **Commits**: 2484
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 6 | 4 | 0 | 1 | 78 |
-| last60d | 2026-10-10 | 0 | 13 | 4 | 1 | 5 | 139 |
-| 90d | 2026-09-10 | 2 | 18 | 5 | 4 | 8 | 425 |
-| last180d | 2026-06-12 | 2 | 29 | 5 | 6 | 9 | 493 |
-| 360d | 2025-12-14 | 2 | 31 | 5 | 7 | 13 | 496 |
-| last720d | 2024-12-19 | 2 | 35 | 5 | 13 | 17 | 504 |
+| 30d | 2026-11-10 | 0 | 5 | 3 | 0 | 1 | 78 |
+| last60d | 2026-10-11 | 0 | 13 | 5 | 1 | 5 | 139 |
+| 90d | 2026-09-11 | 2 | 18 | 6 | 4 | 8 | 425 |
+| last180d | 2026-06-13 | 2 | 29 | 6 | 6 | 9 | 493 |
+| 360d | 2025-12-15 | 2 | 31 | 6 | 7 | 13 | 496 |
+| last720d | 2024-12-20 | 2 | 35 | 6 | 13 | 17 | 504 |
+
+## Distribution status
+
+Reported by **112** distros on [repology.org](https://repology.org/project/trash-cli). **25** are ✅ on the latest upstream release, **81** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `0.24.5.26` | ⚠️ outdated |
+| Debian 14 | `0.24.5.26` | ⚠️ outdated |
+| Debian 13 | `0.24.5.26` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `0.24.5.26` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `0.23.11.10` | ⚠️ outdated |
+| Arch | `0.24.5.26` | ⚠️ outdated |
+| Homebrew | `0.26.9.29` | ✅ latest |
+| Fedora rawhide | `0.26.9.29` | ✅ latest |
+| Nix unstable | `0.26.9.29` | ✅ latest |
+| Void | `0.26.9.29` | ✅ latest |
+| Alpine edge | `0.26.9.29` | ✅ latest |
+| openSUSE Tumbleweed | `0.26.9.29` | ✅ latest |
 
 ## Improve this data
 
@@ -72,4 +91,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T09:33:17Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T12:50:26Z._
