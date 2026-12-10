@@ -1,19 +1,19 @@
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: trash-cli
   binnames:
     - trash-cli
   visiblename: trash-cli
-  version: 0.17.1.14
-  origversion: 0.17.1.14-5
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.3
   status: outdated
   maintainers:
     - stefano@karapetsas.com
     - jmtd@debian.org
   categories:
     - utils
-- repo: devuan_unstable
-  subrepo: unstable/main
+- repo: kali_rolling
+  subrepo: main
   srcname: trash-cli
   binnames:
     - trash-cli
@@ -26,34 +26,6 @@
     - jmtd@debian.org
   categories:
     - utils
-- repo: salix_14_2
-  srcname: trash-cli
-  visiblename: trash-cli
-  version: 0.12.9.14
-  origversion: null
-  status: outdated
-  summary: trash-cli (Command line interface to the freedesktop.org trashcan)
-- repo: slackbuilds
-  srcname: system/trash-cli
-  visiblename: system/trash-cli
-  version: 0.26.9.29
-  origversion: null
-  status: newest
-  maintainers:
-    - isaacyu@protonmail.com
-  categories:
-    - system
-- repo: chimera
-  subrepo: main
-  srcname: trash-cli
-  binname: trash-cli-man
-  visiblename: trash-cli-man
-  version: 0.24.5.26
-  origversion: 0.24.5.26-r2
-  status: outdated
-  summary: Command line interface to the freedesktop.org trashcan (manual pages)
-  licenses:
-    - GPL-2.0-or-later
 - repo: alpine_3_18
   subrepo: community
   srcname: trash-cli
@@ -117,17 +89,6 @@
   summary: Command line interface to the freedesktop.org trashcan (documentation)
   maintainers:
     - anjan@momi.ca
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: trash-cli
-  binname: trash-cli-pycache
-  visiblename: trash-cli-pycache
-  version: 0.24.5.26
-  origversion: 0.24.5.26-r2
-  status: outdated
-  summary: Command line interface to the freedesktop.org trashcan (Python bytecode)
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_3_19
@@ -312,6 +273,20 @@
     - hugo@whynothugo.nl
   licenses:
     - GPL-2.0-or-later
+- repo: parrot
+  subrepo: parrot/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.3
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
 - repo: alpine_3_24
   subrepo: community
   srcname: trash-cli
@@ -439,6 +414,20 @@
   summary: Command line trashcan (recycle bin) interface
   licenses:
     - GPL-2.0-only
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.3
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
 - repo: arch_testing
   subrepo: extra-testing
   srcname: trash-cli
@@ -506,6 +495,28 @@
   summary: Command line interface to the freedesktop.org trashcan (documentation)
   licenses:
     - GPL-2.0-or-later
+- repo: chimera
+  subrepo: main
+  srcname: trash-cli
+  binname: trash-cli-man
+  visiblename: trash-cli-man
+  version: 0.24.5.26
+  origversion: 0.24.5.26-r2
+  status: outdated
+  summary: Command line interface to the freedesktop.org trashcan (manual pages)
+  licenses:
+    - GPL-2.0-or-later
+- repo: chimera
+  subrepo: main
+  srcname: trash-cli
+  binname: trash-cli-pycache
+  visiblename: trash-cli-pycache
+  version: 0.24.5.26
+  origversion: 0.24.5.26-r2
+  status: outdated
+  summary: Command line interface to the freedesktop.org trashcan (Python bytecode)
+  licenses:
+    - GPL-2.0-or-later
 - repo: debian_11
   subrepo: bullseye/main
   srcname: trash-cli
@@ -562,6 +573,15 @@
     - jmtd@debian.org
   categories:
     - utils
+- repo: pclinuxos
+  srcname: python-trash-cli
+  visiblename: python-trash-cli
+  version: 0.11.2
+  origversion: 0.11.2-4pclos2013
+  status: outdated
+  summary: Command line interface to FreeDesktop.org Trash.
+  categories:
+    - Development/Libraries
 - repo: debian_unstable
   subrepo: sid/main
   srcname: trash-cli
@@ -590,6 +610,34 @@
     - jmtd@debian.org
   categories:
     - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.17.1.14
+  origversion: 0.17.1.14-5
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.4
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
 - repo: epel_8
   srcname: trash-cli
   visiblename: trash-cli
@@ -788,20 +836,6 @@
   origversion: null
   status: rolling
   summary: Command-line interface to the freedesktop.org trashcan
-- repo: kali_rolling
-  subrepo: main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.4
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
 - repo: liguros_stable
   srcname: app-misc/trash-cli
   visiblename: app-misc/trash-cli
@@ -844,6 +878,20 @@
     - GPL-2
   categories:
     - app-misc
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.17.1.14
+  origversion: 0.17.1.14-5
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
 - repo: liguros_develop
   srcname: app-misc/trash-cli
   visiblename: app-misc/trash-cli
@@ -1024,71 +1072,6 @@
     - jmtd@debian.org
   categories:
     - utils
-- repo: parrot
-  subrepo: parrot/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.3
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.3
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: pclinuxos
-  srcname: python-trash-cli
-  visiblename: python-trash-cli
-  version: 0.11.2
-  origversion: 0.11.2-4pclos2013
-  status: outdated
-  summary: Command line interface to FreeDesktop.org Trash.
-  categories:
-    - Development/Libraries
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.17.1.14
-  origversion: 0.17.1.14-5
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.3
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
 - repo: pypi
   srcname: trash-cli
   binname: trash-cli
@@ -1173,6 +1156,23 @@
     - GPLv2+
   categories:
     - Development/Python
+- repo: salix_14_2
+  srcname: trash-cli
+  visiblename: trash-cli
+  version: 0.12.9.14
+  origversion: null
+  status: outdated
+  summary: trash-cli (Command line interface to the freedesktop.org trashcan)
+- repo: slackbuilds
+  srcname: system/trash-cli
+  visiblename: system/trash-cli
+  version: 0.26.9.29
+  origversion: null
+  status: newest
+  maintainers:
+    - isaacyu@protonmail.com
+  categories:
+    - system
 - repo: slitaz_i486
   srcname: trash-cli
   binname: trash-cli
