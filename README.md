@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,674 · **Forks**: 219 · **Open issues**: 279 · **Contributors**: 58
+- **Stars**: 4,675 · **Forks**: 219 · **Open issues**: 279 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 93 · **Open PRs**: 7 · **Closed issues**: 201 · **Open issues**: 78 · **Commits**: 2484
+- **Releases**: 2 · **Merged PRs**: 93 · **Open PRs**: 8 · **Closed issues**: 201 · **Open issues**: 78 · **Commits**: 2484
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 4 | 3 | 0 | 1 | 78 |
-| last60d | 2026-10-12 | 0 | 12 | 6 | 1 | 5 | 139 |
-| 90d | 2026-09-12 | 2 | 18 | 7 | 4 | 8 | 425 |
-| last180d | 2026-06-14 | 2 | 29 | 7 | 6 | 9 | 493 |
-| 360d | 2025-12-16 | 2 | 31 | 7 | 7 | 13 | 496 |
-| last720d | 2024-12-21 | 2 | 35 | 7 | 13 | 17 | 504 |
+| 30d | 2026-11-12 | 0 | 4 | 4 | 0 | 1 | 78 |
+| last60d | 2026-10-13 | 0 | 11 | 7 | 1 | 4 | 139 |
+| 90d | 2026-09-13 | 2 | 18 | 8 | 4 | 8 | 425 |
+| last180d | 2026-06-15 | 2 | 29 | 8 | 6 | 9 | 493 |
+| 360d | 2025-12-17 | 2 | 31 | 8 | 7 | 13 | 496 |
+| last720d | 2024-12-22 | 2 | 35 | 8 | 13 | 17 | 504 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T13:34:15Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T13:34:51Z._
