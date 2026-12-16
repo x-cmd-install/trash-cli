@@ -14,15 +14,15 @@ x install trash-cli
 
 ## Code insight
 
-Total: **14,957** lines of code across **571** files in the top 5 languages.
+Total: **15,096** lines of code across **575** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 13,630 | 298 | 4,022 | 550 |
+| Python | 13,821 | 310 | 4,057 | 555 |
 | Html | 509 | 4 | 1 | 1 |
 | ReStructuredText | 407 | 0 | 213 | 2 |
 | Bash | 199 | 89 | 49 | 16 |
-| ForgeConfig | 132 | 21 | 19 | 2 |
+| ForgeConfig | 80 | 8 | 5 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -42,45 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.26.9.29` (2026-09-29)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 4,678 · **Forks**: 221 · **Open issues**: 280 · **Contributors**: 58
+- **Stars**: 4,680 · **Forks**: 221 · **Open issues**: 280 · **Contributors**: 58
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 95 · **Open PRs**: 8 · **Closed issues**: 201 · **Open issues**: 79 · **Commits**: 2486
+- **Releases**: 2 · **Merged PRs**: 96 · **Open PRs**: 7 · **Closed issues**: 201 · **Open issues**: 79 · **Commits**: 2502
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 6 | 4 | 0 | 2 | 70 |
-| last60d | 2026-10-16 | 0 | 11 | 7 | 1 | 5 | 128 |
-| 90d | 2026-09-16 | 1 | 20 | 8 | 4 | 9 | 422 |
-| last180d | 2026-06-18 | 2 | 31 | 8 | 6 | 10 | 495 |
-| 360d | 2025-12-20 | 2 | 33 | 8 | 7 | 14 | 498 |
-| last720d | 2024-12-25 | 2 | 37 | 8 | 13 | 18 | 506 |
-
-## Distribution status
-
-Reported by **113** distros on [repology.org](https://repology.org/project/trash-cli). **26** are ✅ on the latest upstream release, **81** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.24.5.26` | ⚠️ outdated |
-| Debian 14 | `0.24.5.26` | ⚠️ outdated |
-| Debian 13 | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.23.11.10` | ⚠️ outdated |
-| Arch | `0.24.5.26` | ⚠️ outdated |
-| Homebrew | `0.26.9.29` | ✅ latest |
-| Fedora rawhide | `0.26.9.29` | ✅ latest |
-| Nix unstable | `0.26.9.29` | ✅ latest |
-| Void | `0.26.9.29` | ✅ latest |
-| Alpine edge | `0.26.9.29` | ✅ latest |
-| openSUSE Tumbleweed | `0.26.9.29` | ✅ latest |
+| 30d | 2026-11-16 | 0 | 7 | 3 | 0 | 2 | 86 |
+| last60d | 2026-10-17 | 0 | 12 | 6 | 1 | 5 | 144 |
+| 90d | 2026-09-17 | 1 | 21 | 7 | 4 | 9 | 438 |
+| last180d | 2026-06-19 | 2 | 32 | 7 | 6 | 10 | 511 |
+| 360d | 2025-12-21 | 2 | 34 | 7 | 7 | 14 | 514 |
+| last720d | 2024-12-26 | 2 | 38 | 7 | 13 | 18 | 522 |
 
 ## Improve this data
 
@@ -91,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T18:12:39Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T10:58:35Z._
