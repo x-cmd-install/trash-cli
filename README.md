@@ -14,11 +14,11 @@ x install trash-cli
 
 ## Code insight
 
-Total: **15,117** lines of code across **577** files in the top 5 languages.
+Total: **15,118** lines of code across **574** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 13,842 | 310 | 4,065 | 557 |
+| Python | 13,843 | 314 | 4,085 | 554 |
 | Html | 509 | 4 | 1 | 1 |
 | ReStructuredText | 407 | 0 | 213 | 2 |
 | Bash | 199 | 89 | 49 | 16 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `0.26.9.29` (2026-09-29)
-- **Last commit**: 2026-12-16
+- **Last commit**: 2026-12-19
 
 ## Popularity
 
@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 97 · **Open PRs**: 8 · **Closed issues**: 201 · **Open issues**: 79 · **Commits**: 2503
+- **Releases**: 2 · **Merged PRs**: 100 · **Open PRs**: 7 · **Closed issues**: 201 · **Open issues**: 79 · **Commits**: 2515
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 7 | 4 | 0 | 2 | 87 |
-| last60d | 2026-10-20 | 0 | 13 | 7 | 1 | 5 | 145 |
-| 90d | 2026-09-20 | 1 | 22 | 8 | 3 | 9 | 439 |
-| last180d | 2026-06-22 | 2 | 33 | 8 | 6 | 10 | 512 |
-| 360d | 2025-12-24 | 2 | 35 | 8 | 7 | 14 | 515 |
-| last720d | 2024-12-29 | 2 | 39 | 8 | 13 | 18 | 523 |
+| 30d | 2026-11-20 | 0 | 10 | 2 | 0 | 1 | 52 |
+| last60d | 2026-10-21 | 0 | 16 | 6 | 1 | 5 | 120 |
+| 90d | 2026-09-21 | 1 | 25 | 7 | 3 | 9 | 435 |
+| last180d | 2026-06-23 | 2 | 36 | 7 | 6 | 10 | 524 |
+| 360d | 2025-12-25 | 2 | 38 | 7 | 7 | 14 | 527 |
+| last720d | 2024-12-30 | 2 | 42 | 7 | 13 | 18 | 535 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T03:45:46Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T03:32:05Z._
