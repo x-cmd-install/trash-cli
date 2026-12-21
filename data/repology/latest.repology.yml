@@ -1,3 +1,103 @@
+- repo: raspbian_stable
+  subrepo: main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.3
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
+- repo: raspbian_testing
+  subrepo: main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.4
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
+- repo: pypi
+  srcname: trash-cli
+  binname: trash-cli
+  visiblename: trash-cli
+  version: 0.26.9.29
+  origversion: null
+  status: newest
+  summary: Command line interface to FreeDesktop.org Trash.
+  maintainers:
+    - andrea@andreafrancia.it
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.17.1.14
+  origversion: 0.17.1.14-5
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
+- repo: arch
+  subrepo: extra
+  srcname: trash-cli
+  binname: trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-3
+  status: outdated
+  summary: Command line trashcan (recycle bin) interface
+  licenses:
+    - GPL-2.0-only
+- repo: arch_testing
+  subrepo: extra-testing
+  srcname: trash-cli
+  binname: trash-cli
+  visiblename: trash-cli
+  version: 0.26.9.29
+  origversion: 0.26.9.29-1
+  status: newest
+  summary: Command line trashcan (recycle bin) interface
+  licenses:
+    - GPL-2.0-only
+- repo: aosc
+  srcname: app-utils/trash-cli
+  binname: trash-cli
+  visiblename: trash-cli
+  version: 0.26.9.29
+  origversion: null
+  status: newest
+  summary: Command line interface to the freedesktop.org trashcan
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - utils
+- repo: parrot
+  subrepo: parrot/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.3
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
 - repo: alpine_3_18
   subrepo: community
   srcname: trash-cli
@@ -232,6 +332,29 @@
     - hugo@whynothugo.nl
   licenses:
     - GPL-2.0-or-later
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.3
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
+- repo: pclinuxos
+  srcname: python-trash-cli
+  visiblename: python-trash-cli
+  version: 0.11.2
+  origversion: 0.11.2-4pclos2013
+  status: outdated
+  summary: Command line interface to FreeDesktop.org Trash.
+  categories:
+    - Development/Libraries
 - repo: alpine_3_24
   subrepo: community
   srcname: trash-cli
@@ -245,20 +368,6 @@
     - hugo@whynothugo.nl
   licenses:
     - GPL-2.0-or-later
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.4
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - universe/utils
 - repo: alpine_3_24
   subrepo: community
   srcname: trash-cli
@@ -378,40 +487,6 @@
     - GPL-2.0-or-later
   categories:
     - File tools
-- repo: aosc
-  srcname: app-utils/trash-cli
-  binname: trash-cli
-  visiblename: trash-cli
-  version: 0.26.9.29
-  origversion: null
-  status: newest
-  summary: Command line interface to the freedesktop.org trashcan
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - utils
-- repo: arch
-  subrepo: extra
-  srcname: trash-cli
-  binname: trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-3
-  status: outdated
-  summary: Command line trashcan (recycle bin) interface
-  licenses:
-    - GPL-2.0-only
-- repo: arch_testing
-  subrepo: extra-testing
-  srcname: trash-cli
-  binname: trash-cli
-  visiblename: trash-cli
-  version: 0.26.9.29
-  origversion: 0.26.9.29-1
-  status: newest
-  summary: Command line trashcan (recycle bin) interface
-  licenses:
-    - GPL-2.0-only
 - repo: aur
   srcname: trash-cli-git
   binname: trash-cli-git
@@ -451,21 +526,10 @@
   srcname: trash-cli
   binname: trash-cli
   visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-r2
-  status: outdated
+  version: 0.26.9.29
+  origversion: 0.26.9.29-r0
+  status: newest
   summary: Command line interface to the freedesktop.org trashcan
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: main
-  srcname: trash-cli
-  binname: trash-cli-doc
-  visiblename: trash-cli-doc
-  version: 0.24.5.26
-  origversion: 0.24.5.26-r2
-  status: outdated
-  summary: Command line interface to the freedesktop.org trashcan (documentation)
   licenses:
     - GPL-2.0-or-later
 - repo: chimera
@@ -473,9 +537,9 @@
   srcname: trash-cli
   binname: trash-cli-man
   visiblename: trash-cli-man
-  version: 0.24.5.26
-  origversion: 0.24.5.26-r2
-  status: outdated
+  version: 0.26.9.29
+  origversion: 0.26.9.29-r0
+  status: newest
   summary: Command line interface to the freedesktop.org trashcan (manual pages)
   licenses:
     - GPL-2.0-or-later
@@ -484,9 +548,9 @@
   srcname: trash-cli
   binname: trash-cli-pycache
   visiblename: trash-cli-pycache
-  version: 0.24.5.26
-  origversion: 0.24.5.26-r2
-  status: outdated
+  version: 0.26.9.29
+  origversion: 0.26.9.29-r0
+  status: newest
   summary: Command line interface to the freedesktop.org trashcan (Python bytecode)
   licenses:
     - GPL-2.0-or-later
@@ -540,6 +604,20 @@
   visiblename: trash-cli
   version: 0.24.5.26
   origversion: 0.24.5.26-0.4
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.17.1.14
+  origversion: 0.17.1.14-5
   status: outdated
   maintainers:
     - stefano@karapetsas.com
@@ -696,6 +774,17 @@
     - GPL-2.0-or-later
   categories:
     - Unspecified
+- repo: nix_stable_25_11
+  srcname: trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: null
+  status: outdated
+  summary: Command line interface to the freedesktop.org trashcan
+  maintainers:
+    - robert@rycee.net
+  licenses:
+    - GPL-2.0-or-later
 - repo: fedora_44
   subrepo: updates
   srcname: trash-cli
@@ -856,6 +945,20 @@
     - GPL-2
   categories:
     - app-misc
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.3
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - utils
 - repo: liguros_develop
   srcname: app-misc/trash-cli
   visiblename: app-misc/trash-cli
@@ -964,17 +1067,6 @@
     - robert@rycee.net
   licenses:
     - GPL-2.0-or-later
-- repo: nix_stable_25_11
-  srcname: trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: null
-  status: outdated
-  summary: Command line interface to the freedesktop.org trashcan
-  maintainers:
-    - robert@rycee.net
-  licenses:
-    - GPL-2.0-or-later
 - repo: nix_stable_26_05
   srcname: trash-cli
   visiblename: trash-cli
@@ -1030,123 +1122,6 @@
   visiblename: trash-cli
   version: 0.17.1.14
   origversion: 0.17.1.14-5
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.3
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: parrot
-  subrepo: parrot/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.3
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: pclinuxos
-  srcname: python-trash-cli
-  visiblename: python-trash-cli
-  version: 0.11.2
-  origversion: 0.11.2-4pclos2013
-  status: outdated
-  summary: Command line interface to FreeDesktop.org Trash.
-  categories:
-    - Development/Libraries
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.17.1.14
-  origversion: 0.17.1.14-5
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.3
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: pypi
-  srcname: trash-cli
-  binname: trash-cli
-  visiblename: trash-cli
-  version: 0.26.9.29
-  origversion: null
-  status: newest
-  summary: Command line interface to FreeDesktop.org Trash.
-  maintainers:
-    - andrea@andreafrancia.it
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.17.1.14
-  origversion: 0.17.1.14-5
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: raspbian_stable
-  subrepo: main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.3
-  status: outdated
-  maintainers:
-    - stefano@karapetsas.com
-    - jmtd@debian.org
-  categories:
-    - utils
-- repo: raspbian_testing
-  subrepo: main
-  srcname: trash-cli
-  binnames:
-    - trash-cli
-  visiblename: trash-cli
-  version: 0.24.5.26
-  origversion: 0.24.5.26-0.4
   status: outdated
   maintainers:
     - stefano@karapetsas.com
@@ -1397,6 +1372,20 @@
   visiblename: trash-cli
   version: 0.24.5.26
   origversion: 0.24.5.26-0.3build1
+  status: outdated
+  maintainers:
+    - stefano@karapetsas.com
+    - jmtd@debian.org
+  categories:
+    - universe/utils
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: trash-cli
+  binnames:
+    - trash-cli
+  visiblename: trash-cli
+  version: 0.24.5.26
+  origversion: 0.24.5.26-0.4
   status: outdated
   maintainers:
     - stefano@karapetsas.com
