@@ -46,7 +46,7 @@ x install trash-cli
 
 ## 流行度
 
-- **Star**: 4,681 · **Fork**: 221 · **开放 issue**: 280 · **贡献者**: 58
+- **Star**: 4,683 · **Fork**: 221 · **开放 issue**: 280 · **贡献者**: 58
 
 ## 累计统计
 
@@ -56,31 +56,12 @@ x install trash-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 10 | 3 | 0 | 1 | 58 |
-| last60d | 2026-10-23 | 0 | 16 | 7 | 1 | 5 | 126 |
-| 90d | 2026-09-23 | 1 | 25 | 7 | 1 | 9 | 441 |
-| last180d | 2026-06-25 | 2 | 36 | 7 | 6 | 10 | 530 |
-| 360d | 2025-12-27 | 2 | 38 | 7 | 7 | 14 | 533 |
-| last720d | 2025-01-01 | 2 | 42 | 7 | 13 | 18 | 541 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/trash-cli) 上共有 **112** 个发行版报告此项目。**29** 个 ✅ 已是最新上游版本，**77** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.24.5.26` | ⚠️ outdated |
-| Debian 14 | `0.24.5.26` | ⚠️ outdated |
-| Debian 13 | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.23.11.10` | ⚠️ outdated |
-| Arch | `0.24.5.26` | ⚠️ outdated |
-| Homebrew | `0.26.9.29` | ✅ latest |
-| Fedora rawhide | `0.26.9.29` | ✅ latest |
-| Nix unstable | `0.26.9.29` | ✅ latest |
-| Void | `0.26.9.29` | ✅ latest |
-| Alpine edge | `0.26.9.29` | ✅ latest |
-| openSUSE Tumbleweed | `0.26.9.29` | ✅ latest |
+| 30d | 2026-11-23 | 0 | 10 | 3 | 0 | 1 | 58 |
+| last60d | 2026-10-24 | 0 | 16 | 7 | 1 | 5 | 126 |
+| 90d | 2026-09-24 | 1 | 25 | 7 | 1 | 9 | 441 |
+| last180d | 2026-06-26 | 2 | 36 | 7 | 6 | 10 | 530 |
+| 360d | 2025-12-28 | 2 | 38 | 7 | 7 | 14 | 533 |
+| last720d | 2025-01-02 | 2 | 42 | 7 | 13 | 18 | 541 |
 
 ## 改进这些数据
 
@@ -91,4 +72,4 @@ trash-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T05:26:19Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T04:41:20Z._
