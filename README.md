@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 2 · **Merged PRs**: 100 · **Open PRs**: 7 · **Closed issues**: 201 · **Open issues**: 79 · **Commits**: 2521
+- **Releases**: 2 · **Merged PRs**: 100 · **Open PRs**: 8 · **Closed issues**: 201 · **Open issues**: 79 · **Commits**: 2521
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 10 | 3 | 0 | 1 | 58 |
-| last60d | 2026-10-24 | 0 | 16 | 7 | 1 | 5 | 126 |
-| 90d | 2026-09-24 | 1 | 25 | 7 | 1 | 9 | 441 |
-| last180d | 2026-06-26 | 2 | 36 | 7 | 6 | 10 | 530 |
-| 360d | 2025-12-28 | 2 | 38 | 7 | 7 | 14 | 533 |
-| last720d | 2025-01-02 | 2 | 42 | 7 | 13 | 18 | 541 |
+| 30d | 2026-11-24 | 0 | 10 | 4 | 0 | 1 | 58 |
+| last60d | 2026-10-25 | 0 | 16 | 8 | 1 | 5 | 126 |
+| 90d | 2026-09-25 | 1 | 25 | 8 | 1 | 9 | 441 |
+| last180d | 2026-06-27 | 2 | 36 | 8 | 6 | 10 | 530 |
+| 360d | 2025-12-29 | 2 | 38 | 8 | 7 | 14 | 533 |
+| last720d | 2025-01-03 | 2 | 42 | 8 | 13 | 18 | 541 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:41:19Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T04:46:44Z._
