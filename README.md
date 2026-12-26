@@ -56,31 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 10 | 3 | 0 | 1 | 59 |
-| last60d | 2026-10-26 | 0 | 17 | 7 | 1 | 5 | 127 |
-| 90d | 2026-09-26 | 1 | 26 | 7 | 1 | 9 | 442 |
-| last180d | 2026-06-28 | 2 | 37 | 7 | 6 | 10 | 531 |
-| 360d | 2025-12-30 | 2 | 39 | 7 | 7 | 14 | 534 |
-| last720d | 2025-01-04 | 2 | 43 | 7 | 13 | 18 | 542 |
-
-## Distribution status
-
-Reported by **112** distros on [repology.org](https://repology.org/project/trash-cli). **29** are ✅ on the latest upstream release, **76** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.24.5.26` | ⚠️ outdated |
-| Debian 14 | `0.24.5.26` | ⚠️ outdated |
-| Debian 13 | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.24.5.26` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.23.11.10` | ⚠️ outdated |
-| Arch | `0.24.5.26` | ⚠️ outdated |
-| Homebrew | `0.26.9.29` | ✅ latest |
-| Fedora rawhide | `0.26.9.29` | ✅ latest |
-| Nix unstable | `0.26.9.29` | ✅ latest |
-| Void | `0.26.9.29` | ✅ latest |
-| Alpine edge | `0.26.9.29` | ✅ latest |
-| openSUSE Tumbleweed | `0.26.9.29` | ✅ latest |
+| 30d | 2026-11-26 | 0 | 10 | 3 | 0 | 1 | 59 |
+| last60d | 2026-10-27 | 0 | 17 | 7 | 1 | 5 | 127 |
+| 90d | 2026-09-27 | 1 | 26 | 7 | 1 | 9 | 442 |
+| last180d | 2026-06-29 | 2 | 37 | 7 | 6 | 10 | 531 |
+| 360d | 2025-12-31 | 2 | 39 | 7 | 7 | 14 | 534 |
+| last720d | 2025-01-05 | 2 | 43 | 7 | 13 | 18 | 542 |
 
 ## Improve this data
 
@@ -91,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T04:31:25Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T04:29:24Z._
