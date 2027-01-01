@@ -26,11 +26,11 @@ x install trash-cli
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.2 / 10**
+总评分: **4.1 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/13 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/14 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -46,7 +46,7 @@ x install trash-cli
 
 ## 流行度
 
-- **Star**: 4,684 · **Fork**: 228 · **开放 issue**: 280 · **贡献者**: 58
+- **Star**: 4,685 · **Fork**: 228 · **开放 issue**: 280 · **贡献者**: 58
 
 ## 累计统计
 
@@ -56,12 +56,12 @@ x install trash-cli
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 10 | 10 | 0 | 1 | 55 |
-| last60d | 2026-11-01 | 0 | 16 | 13 | 1 | 5 | 123 |
-| 90d | 2026-10-02 | 0 | 25 | 13 | 1 | 9 | 191 |
-| last180d | 2026-07-04 | 2 | 33 | 13 | 6 | 10 | 511 |
-| 360d | 2026-01-05 | 2 | 39 | 13 | 7 | 13 | 534 |
-| last720d | 2025-01-10 | 2 | 43 | 13 | 13 | 18 | 542 |
+| 30d | 2026-12-02 | 0 | 10 | 10 | 0 | 1 | 55 |
+| last60d | 2026-11-02 | 0 | 16 | 13 | 1 | 5 | 123 |
+| 90d | 2026-10-03 | 0 | 22 | 13 | 1 | 8 | 191 |
+| last180d | 2026-07-05 | 2 | 33 | 13 | 6 | 10 | 511 |
+| 360d | 2026-01-06 | 2 | 39 | 13 | 7 | 13 | 534 |
+| last720d | 2025-01-11 | 2 | 43 | 13 | 12 | 18 | 542 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ trash-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T04:55:08Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T05:14:49Z._
