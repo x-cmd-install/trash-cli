@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,685 · **Forks**: 228 · **Open issues**: 280 · **Contributors**: 58
+- **Stars**: 4,686 · **Forks**: 228 · **Open issues**: 280 · **Contributors**: 58
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 10 | 10 | 0 | 1 | 55 |
-| last60d | 2026-11-02 | 0 | 16 | 13 | 1 | 5 | 123 |
-| 90d | 2026-10-03 | 0 | 22 | 13 | 1 | 8 | 191 |
-| last180d | 2026-07-05 | 2 | 33 | 13 | 6 | 10 | 511 |
-| 360d | 2026-01-06 | 2 | 39 | 13 | 7 | 13 | 534 |
-| last720d | 2025-01-11 | 2 | 43 | 13 | 12 | 18 | 542 |
+| 30d | 2026-12-03 | 0 | 10 | 10 | 0 | 1 | 55 |
+| last60d | 2026-11-03 | 0 | 16 | 13 | 1 | 5 | 123 |
+| 90d | 2026-10-04 | 0 | 21 | 13 | 1 | 8 | 191 |
+| last180d | 2026-07-06 | 2 | 32 | 13 | 6 | 10 | 511 |
+| 360d | 2026-01-07 | 2 | 39 | 13 | 7 | 13 | 534 |
+| last720d | 2025-01-12 | 2 | 42 | 13 | 12 | 18 | 542 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for trash-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T05:14:48Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T04:45:03Z._
